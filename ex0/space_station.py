@@ -12,16 +12,18 @@ class SpaceStation(BaseModel):
     is_operational: bool = True
     notes: str | None = Field(default=None, max_length=200)
 
-valid_station = SpaceStation(
-        station_id="ISS001",
-        name="International Space Station",
-        crew_size=6,
-        power_level=85.5,
-        oxygen_level=92.3,
-        last_maintenance=datetime(2026, 8, 3, 20, 0, 0),
-    )
 
 def main() -> None:
+
+    valid_station = SpaceStation(
+            station_id="ISS001",
+            name="International Space Station",
+            crew_size=6,
+            power_level=85.5,
+            oxygen_level=92.3,
+            last_maintenance=datetime(2026, 8, 3, 20, 0, 0),
+        )
+    
     print("Space Station Data Validation")
     print("========================================")
 
@@ -51,7 +53,7 @@ def main() -> None:
             crew_size=21,
             power_level=85.5,
             oxygen_level=92.3,
-            last_maintenance=datetime(2026, 6, 11, 20, 0, 0),
+            last_maintenance=datetime(2026, 8, 3, 20, 0, 0),
         )
     except ValidationError as e:
         print("Expected validation error:")
