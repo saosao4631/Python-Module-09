@@ -16,13 +16,13 @@ class SpaceStation(BaseModel):
 def main() -> None:
 
     valid_station = SpaceStation(
-            station_id="ISS001",
-            name="International Space Station",
-            crew_size=6,
-            power_level=85.5,
-            oxygen_level=92.3,
-            last_maintenance=datetime(2026, 8, 3, 20, 0, 0),
-        )
+        station_id="ISS001",
+        name="International Space Station",
+        crew_size=6,
+        power_level=85.5,
+        oxygen_level=92.3,
+        last_maintenance=datetime(2026, 8, 3, 20, 0, 0),
+    )
     
     print("Space Station Data Validation")
     print("========================================")
