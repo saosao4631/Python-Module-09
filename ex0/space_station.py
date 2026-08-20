@@ -23,10 +23,9 @@ def main() -> None:
         oxygen_level=92.3,
         last_maintenance=datetime(2026, 8, 3, 20, 0, 0),
     )
-    
+
     print("Space Station Data Validation")
     print("========================================")
-
 
     print("Valid station created:")
     print(f"ID: {valid_station.station_id}")
