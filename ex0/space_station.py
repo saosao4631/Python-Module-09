@@ -49,7 +49,7 @@ def main() -> None:
         _ = SpaceStation(
             station_id="ISS001",
             name="International Space Station",
-            crew_size=21,
+            crew_size=99999999999999999,
             power_level=85.5,
             oxygen_level=92.3,
             last_maintenance=datetime(2026, 8, 3, 20, 0, 0),
