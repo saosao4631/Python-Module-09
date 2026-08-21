@@ -16,11 +16,11 @@ class SpaceStation(BaseModel):
 def main() -> None:
 
     valid_station = SpaceStation(
-        station_id="ISS001",
-        name="International Space Station",
-        crew_size=6,
-        power_level=85.5,
-        oxygen_level=92.3,
+        station_id="ABR266",
+        name="'Titan Mining Outpost",
+        crew_size=4,
+        power_level=94.4,
+        oxygen_level=97.3,
         last_maintenance=datetime(2026, 8, 3, 20, 0, 0),
     )
 
@@ -47,11 +47,11 @@ def main() -> None:
 
     try:
         _ = SpaceStation(
-            station_id="ISS001",
-            name="International Space Station",
+            station_id="ABR266",
+            name="'Titan Mining Outpost",
             crew_size=99999999999999999,
-            power_level=85.5,
-            oxygen_level=92.3,
+            power_level=94.4,
+            oxygen_level=97.3,
             last_maintenance=datetime(2026, 8, 3, 20, 0, 0),
         )
     except ValidationError as e:

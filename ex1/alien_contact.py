@@ -52,11 +52,11 @@ def main() -> None:
     valid = AlienContact(
         contact_id="AC_2024_001",
         timestamp=datetime(2026, 8, 6, 20, 0, 0),
-        location="Area 51, Nevada",
-        contact_type=ContactType.RADIO,
-        signal_strength=8.5,
-        duration_minutes=45,
-        witness_count=5,
+        location="Atacama Desert, Chile",
+        contact_type=ContactType.VISUAL,
+        signal_strength=9.6,
+        duration_minutes=99,
+        witness_count=11,
         message_received="Greetings from Zeta Reticuli",
     )
 
@@ -77,11 +77,11 @@ def main() -> None:
         _ = AlienContact(
             contact_id="AC_2024_001",
             timestamp=datetime(2026, 8, 6, 20, 0, 0),
-            location="Area 51, Nevada",
+            location="Atacama Desert, Chile",
             contact_type=ContactType.TELEPATHIC,
-            signal_strength=8.5,
-            duration_minutes=45,
-            witness_count=2,
+            signal_strength=9.6,
+            duration_minutes=99,
+            witness_count=1,
             message_received="Greetings from Zeta Reticuli",
         )
     except ValidationError as e:
